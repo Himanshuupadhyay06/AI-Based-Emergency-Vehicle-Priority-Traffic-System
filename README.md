@@ -206,11 +206,17 @@ The traffic signal control is evaluated in a SUMO simulation environment. The cu
 
 The detection model and lane mapping approach require further evaluation under real-world conditions, including different weather, lighting, camera angles, and traffic scenarios.
 
-## 👨‍💻 Author
+## 👨‍💻 Project Credits
 
-**Himanshu Upadhyay**
+**Project Developed By:** Himanshu Upadhyay
 
-AI-Based Emergency Vehicle Priority Traffic System
+**Under the Guidance of:** [Mr. Aniket Sharma]
+
+This project was developed as part of a research and educational initiative under the guidance and mentorship of [Mr. Aniket Sharma].
+
+The project focuses on AI-based emergency vehicle detection and traffic signal prioritization using YOLOv8, ByteTrack, and SUMO simulation.
+
+
 
 ## 📄 License
 
