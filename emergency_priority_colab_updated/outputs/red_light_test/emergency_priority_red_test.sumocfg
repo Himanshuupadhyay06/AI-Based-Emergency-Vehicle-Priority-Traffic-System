@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<configuration>
+    <input>
+        <net-file value="C:\Users\himan\emergency_priority_system_classifier_stage\emergency_priority_system\data\sumo_scenarios\network.net.xml" />
+        <route-files value="C:\Users\himan\emergency_priority_system_classifier_stage\emergency_priority_system\outputs\red_light_test\traffic_red_light_test.rou.xml" />
+    </input>
+    <time>
+        <begin value="0" />
+        <end value="100" />
+    </time>
+</configuration>

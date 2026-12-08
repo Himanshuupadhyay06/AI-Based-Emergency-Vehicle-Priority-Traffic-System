@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-10-22T18:21:23.807741+05:30 by Eclipse SUMO sumo 1.28.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="C:\Users\himan\emergency_priority_system_cleaned\emergency_priority_system\data\sumo_scenarios\network.net.xml"/>
+        <route-files value="C:\Users\himan\emergency_priority_system_cleaned\emergency_priority_system\data\sumo_scenarios\traffic.rou.xml"/>
+    </input>
+
+    <output>
+        <statistic-output value="C:\Users\himan\emergency_priority_system_cleaned\emergency_priority_system\data\sumo_scenarios\statistics.xml"/>
+    </output>
+
+    <time>
+        <end value="30"/>
+    </time>
+
+    <report>
+        <duration-log.disable value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+</sumoConfiguration>
+-->
+
+<statistics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/statistic_file.xsd">
+    <performance clockBegin="598827.07" clockEnd="598827.07" clockDuration="0.00" traciDuration="0.00" realTimeFactor="15000.00" vehicleUpdatesPerSecond="0.00" personUpdatesPerSecond="0.00" begin="0.00" end="30.00" duration="30.00"/>
+    <vehicles loaded="6" inserted="6" running="6" waiting="0"/>
+    <teleports total="0" jam="0" yield="0" wrongLane="0"/>
+    <safety collisions="0" emergencyStops="0" emergencyBraking="0"/>
+    <persons loaded="0" running="0" jammed="0"/>
+    <personTeleports total="0" abortWait="0" wrongDest="0"/>
+</statistics>

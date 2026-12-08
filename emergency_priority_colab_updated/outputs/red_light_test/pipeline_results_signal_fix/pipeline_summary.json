@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "mode": "offline_sumo_ground_truth_simulation",
+  "project_dir": "C:\\Users\\himan\\emergency_priority_system_classifier_stage\\emergency_priority_system",
+  "intersection_xy_m": [
+    200.0,
+    200.0
+  ],
+  "priority_threshold_m": 200.0,
+  "input_records": 304,
+  "unique_vehicles": 7,
+  "emergency_records": 95,
+  "priority_records": 65,
+  "priority_time_steps": 34,
+  "fcfs_requests": 2,
+  "fcfs_cleared_vehicles": 2,
+  "fcfs_served_order": [
+    "ambulance1",
+    "ambulance2"
+  ],
+  "eta_available_records": 246,
+  "signal_state_counts": {
+    "NORMAL": 69,
+    "EMERGENCY_GREEN": 29,
+    "YELLOW": 3,
+    "RETURN_YELLOW": 3,
+    "ALL_RED": 2,
+    "RETURN_ALL_RED": 2
+  },
+  "outputs": {
+    "vehicle_results_csv": "C:\\Users\\himan\\emergency_priority_system_classifier_stage\\emergency_priority_system\\outputs\\red_light_test\\pipeline_results_signal_fix\\vehicle_priority_results.csv",
+    "signal_timeline_csv": "C:\\Users\\himan\\emergency_priority_system_classifier_stage\\emergency_priority_system\\outputs\\red_light_test\\pipeline_results_signal_fix\\signal_state_timeline.csv",
+    "summary_json": "C:\\Users\\himan\\emergency_priority_system_classifier_stage\\emergency_priority_system\\outputs\\red_light_test\\pipeline_results_signal_fix\\pipeline_summary.json"
+  },
+  "limitations": [
+    "Uses SUMO ground-truth CSV; live video detections are not integrated.",
+    "ETA uses straight-line distance and current speed; it is not route-aware.",
+    "FCFS ordering is based on first eligible observation in the input CSV.",
+    "Clearance relies on SUMO route/lane metadata and needs validation.",
+    "Signal controller is a software simulation, not a road-signal controller."
+  ]
+}

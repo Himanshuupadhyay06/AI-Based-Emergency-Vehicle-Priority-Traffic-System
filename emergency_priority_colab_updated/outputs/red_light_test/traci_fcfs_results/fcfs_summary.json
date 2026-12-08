@@ -1,0 +1,29 @@
+{
+    "mode": "VIDEO_DRIVEN_SUMO_FCFS",
+    "simulation_end_time_s": 134.0,
+    "video_request_csv": "/content/emergency_priority_colab/outputs/stage8_2_lane_identification/video_verified_lane_mapping.csv",
+    "video_tracks_loaded": [
+        "33"
+    ],
+    "video_tracks_registered": [
+        "33"
+    ],
+    "requested_order": [
+        "ambulance1"
+    ],
+    "served_order": [
+        "ambulance1"
+    ],
+    "arrival_times_s": {
+        "ambulance1": 60.0
+    },
+    "green_grant_times_s": {
+        "ambulance1": 65.0
+    },
+    "fcfs_order_success": true,
+    "all_requested_vehicles_served": true,
+    "controller_final_stage": "NORMAL",
+    "video_sumo_time_offset": null,
+    "mapping_status": "PROVISIONAL_SIMULATION_MAPPING",
+    "note": "Video event time is used as a readiness threshold. SUMO request registration waits for an actual ambulance on the mapped SUMO lane. No fixed clock offset is assumed."
+}

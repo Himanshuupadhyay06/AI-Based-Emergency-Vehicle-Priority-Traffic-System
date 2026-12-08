@@ -1,0 +1,41 @@
+{
+  "status": "completed",
+  "mode": "offline_sumo_ground_truth_simulation",
+  "project_dir": "/content/emergency_priority_colab",
+  "intersection_xy_m": [
+    200.0,
+    200.0
+  ],
+  "priority_threshold_m": 200.0,
+  "input_records": 239,
+  "unique_vehicles": 6,
+  "emergency_records": 30,
+  "priority_records": 16,
+  "priority_time_steps": 16,
+  "fcfs_requests": 1,
+  "fcfs_cleared_vehicles": 1,
+  "fcfs_served_order": [
+    "ambulance1"
+  ],
+  "eta_available_records": 206,
+  "signal_state_counts": {
+    "NORMAL": 42,
+    "EMERGENCY_GREEN": 11,
+    "YELLOW": 3,
+    "RETURN_YELLOW": 3,
+    "ALL_RED": 2,
+    "RETURN_ALL_RED": 2
+  },
+  "outputs": {
+    "vehicle_results_csv": "/content/emergency_priority_colab/outputs/vehicle_priority_results.csv",
+    "signal_timeline_csv": "/content/emergency_priority_colab/outputs/signal_state_timeline.csv",
+    "summary_json": "/content/emergency_priority_colab/outputs/pipeline_summary.json"
+  },
+  "limitations": [
+    "Uses SUMO ground-truth CSV; live video detections are not integrated.",
+    "ETA uses straight-line distance and current speed; it is not route-aware.",
+    "FCFS ordering is based on first eligible observation in the input CSV.",
+    "Clearance relies on SUMO route/lane metadata and needs validation.",
+    "Signal controller is a software simulation, not a road-signal controller."
+  ]
+}

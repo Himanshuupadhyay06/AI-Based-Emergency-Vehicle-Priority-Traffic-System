@@ -1,0 +1,14 @@
+AI-Based Emergency Vehicle Priority Traffic System
+Lightweight Colab migration package
+
+This package preserves the selected Python modules, custom YOLO checkpoint, demo video, SUMO scenario, tests, and selected evidence.
+Training datasets and old training runs are intentionally not copied.
+
+Important limitations:
+- Video-to-SUMO lane mapping is provisional.
+- Video and SUMO timestamps are not calibrated/synchronized.
+- Distance, speed, and ETA in the integrated SUMO run are SUMO simulation values, not calibrated measurements from the source video.
+- 15/15 automated tests are software test results, not real-world traffic validation.
+- Simulation prototype only; never connect to public-road signals.
+
+Before relying on this package, verify all imports and file paths in Colab. The package audit lists any missing expected files.

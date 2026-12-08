@@ -1,0 +1,41 @@
+{
+  "status": "completed",
+  "mode": "custom_yolov8_bytetrack_video",
+  "video_path": "/content/emergency_priority_colab/data/generated_videos/ambulance_test.mp4",
+  "model_path": "/content/emergency_priority_colab/runs/detect/emergency_yolov8n_finetune_15epochs/weights/best.pt",
+  "video_fps": 30.0,
+  "video_width": 960,
+  "video_height": 540,
+  "video_frame_count": 463,
+  "frames_read": 463,
+  "frames_inferred": 463,
+  "frame_stride": 1,
+  "confidence_threshold": 0.05,
+  "image_size": 1280,
+  "detection_rows": 1009,
+  "unique_track_ids": 15,
+  "emergency_candidate_rows": 22,
+  "emergency_candidate_track_ids": [
+    21,
+    24,
+    33,
+    42
+  ],
+  "class_counts": {
+    "road_sign": 463,
+    "car": 460,
+    "truck": 51,
+    "ambulance": 21,
+    "bus": 11,
+    "police": 1,
+    "Vehicle": 1,
+    "auto": 1
+  },
+  "emergency_classification": "PENDING_VERIFICATION",
+  "priority_activation_enabled": false,
+  "outputs": {
+    "detections_csv": "/content/emergency_priority_colab/outputs/stage8_1_video_detection/video_detections.csv",
+    "annotated_video": "/content/emergency_priority_colab/outputs/stage8_1_video_detection/video_detections_annotated.mp4",
+    "summary_json": "/content/emergency_priority_colab/outputs/stage8_1_video_detection/video_detection_summary.json"
+  }
+}

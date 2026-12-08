@@ -1,0 +1,9 @@
+time_s,event,vehicle_id,details
+60.0,video_emergency_request_registered,ambulance1,"video_track=33, video_event_time=5.7667s, lane=N_C_0, link=1, speed=0.00m/s, distance=184.00m, ETA=N/As, mapping=PROVISIONAL_SIMULATION_MAPPING"
+60.0,yellow_transition_started,ambulance1,"video_track=33, duration=3s"
+63.0,all_red_started,ambulance1,all_red_duration=2s
+65.0,priority_green_granted,ambulance1,"video_track=33, lane=N_C_0, link=1"
+79.0,video_vehicle_cleared_junction,ambulance1,"video_track=33, outgoing_lane=C_S_0"
+79.0,clearance_yellow_started,,duration=3s
+82.0,all_red_started,,all_red_duration=2s
+84.0,normal_program_restored,,program=0

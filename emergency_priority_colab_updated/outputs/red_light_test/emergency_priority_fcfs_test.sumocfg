@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configuration>
+    <input>
+        <net-file value="../../data/sumo_scenarios/network.net.xml" />
+        <route-files value="traffic_fcfs_test.rou.xml" />
+    </input>
+    <time>
+        <begin value="0" />
+        <end value="100" />
+    </time>
+</configuration>

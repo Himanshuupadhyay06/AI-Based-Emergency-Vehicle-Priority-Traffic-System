@@ -1,0 +1,61 @@
+COLAB PACKAGE AUDIT
+===================
+Project root: C:\Users\himan\emergency_priority_system_classifier_stage\emergency_priority_system
+Files copied: 51
+Total copied size: 15.29 MB
+
+COPIED FILES
+     0.01 MB  README.md
+     3.10 MB  data/generated_videos/ambulance_test.mp4
+     0.00 MB  data/sumo_scenarios/edges.edg.xml
+     0.00 MB  data/sumo_scenarios/emergency_priority.sumocfg
+     0.02 MB  data/sumo_scenarios/network.net.xml
+     0.00 MB  data/sumo_scenarios/nodes.nod.xml
+     0.00 MB  data/sumo_scenarios/statistics.xml
+     0.00 MB  data/sumo_scenarios/traffic.rou.xml
+     0.01 MB  data/sumo_scenarios/vehicle_ground_truth.csv
+     0.00 MB  outputs/red_light_test/emergency_priority_fcfs_test.sumocfg
+     0.00 MB  outputs/red_light_test/emergency_priority_red_test.sumocfg
+     0.04 MB  outputs/red_light_test/fcfs_vehicle_data.xml
+     0.04 MB  outputs/red_light_test/fcfs_vehicle_data_120.xml
+     0.00 MB  outputs/red_light_test/pipeline_results/pipeline_summary.json
+     0.00 MB  outputs/red_light_test/pipeline_results/signal_state_timeline.csv
+     0.02 MB  outputs/red_light_test/pipeline_results/vehicle_priority_results.csv
+     0.00 MB  outputs/red_light_test/pipeline_results_signal_fix/pipeline_summary.json
+     0.00 MB  outputs/red_light_test/pipeline_results_signal_fix/signal_state_timeline.csv
+     0.02 MB  outputs/red_light_test/pipeline_results_signal_fix/vehicle_priority_results.csv
+     0.00 MB  outputs/red_light_test/traci_fcfs_results/fcfs_event_log.csv
+     0.00 MB  outputs/red_light_test/traci_fcfs_results/fcfs_summary.json
+     0.00 MB  outputs/red_light_test/traci_fcfs_results/fcfs_vehicle_trace.csv
+     0.00 MB  outputs/red_light_test/traffic_fcfs_test.rou.xml
+     0.00 MB  outputs/red_light_test/traffic_red_light_test.rou.xml
+     0.01 MB  outputs/red_light_test/vehicle_ground_truth_fcfs.csv
+     0.01 MB  outputs/stage5_lane_mapping/lane_identification.csv
+     0.00 MB  outputs/stage5_lane_mapping/lane_polygons.json
+     0.01 MB  outputs/stage6_lane_mapping/camera_sumo_integrated.csv
+     0.00 MB  outputs/stage6_lane_mapping/camera_sumo_mapping.json
+     0.00 MB  outputs/stage6_lane_mapping/sumo_lane_link_mapping.csv
+     0.00 MB  outputs/stage8_1_video_detection/video_detection_summary.json
+     0.14 MB  outputs/stage8_1_video_detection/video_detections.csv
+     5.54 MB  outputs/stage8_1_video_detection/video_detections_annotated_h264.mp4
+     0.00 MB  outputs/stage8_2_lane_identification/video_lane_polygons.json
+     0.00 MB  outputs/stage8_2_lane_identification/video_verified_lane_mapping.csv
+     0.00 MB  requirements.txt
+     6.17 MB  runs/detect/emergency_yolov8n_finetune_15epochs/weights/best.pt
+     0.00 MB  src/distance_speed_eta.py
+     0.01 MB  src/emergency_classifier.py
+     0.01 MB  src/emergency_pipeline.py
+     0.01 MB  src/emergency_pipeline_fixed.py
+     0.00 MB  src/emergency_verification.py
+     0.00 MB  src/fcfs_priority_queue.py
+     0.02 MB  src/run_fcfs_traci_simulation.py
+     0.02 MB  src/run_fcfs_traci_simulation_video_integrated.py
+     0.01 MB  src/video_dashboard.py
+     0.01 MB  src/video_detection.py
+     0.00 MB  tests/__init__.py
+     0.00 MB  tests/test_emergency_classifier.py
+     0.00 MB  tests/test_emergency_pipeline.py
+     0.00 MB  tests/test_video_detection.py
+
+MISSING EXPECTED FILES
+None

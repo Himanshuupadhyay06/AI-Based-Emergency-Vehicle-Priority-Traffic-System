@@ -1,0 +1,9 @@
+{
+    "LANE_1": {
+        "sumo_lane_id": "N_C_0",
+        "tls_id": "center",
+        "tls_link_index": 1,
+        "movement": "straight",
+        "mapping_status": "PROVISIONAL_SIMULATION_MAPPING"
+    }
+}
