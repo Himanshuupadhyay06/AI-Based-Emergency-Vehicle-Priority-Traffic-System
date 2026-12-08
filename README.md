@@ -3,15 +3,10 @@
 **An AI-powered intelligent traffic management system that detects emergency vehicles from roadside video and prioritizes their movement through traffic signal preemption in a SUMO simulation environment.**
 
 <p align="center">
-
   <img src="https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white" alt="Python"/>
-
   <img src="https://img.shields.io/badge/YOLOv8-Computer%20Vision-purple" alt="YOLOv8"/>
-
   <img src="https://img.shields.io/badge/SUMO-Traffic%20Simulation-green" alt="SUMO"/>
-
   <img src="https://img.shields.io/badge/Project-Research%20Prototype-orange" alt="Research Prototype"/>
-
 </p>
 
 ## 📌 Overview
@@ -27,7 +22,7 @@ A First-Come, First-Served (FCFS) scheduling mechanism and a traffic signal stat
 ## 🎯 Project Objectives
 
 - Detect emergency vehicles from roadside video using artificial intelligence.
-- Track vehicles across multiple video frames.
+- Track detected vehicles across multiple video frames.
 - Reduce false priority requests through multi-frame detection verification.
 - Associate detected emergency vehicles with the appropriate simulated traffic lane.
 - Provide emergency vehicles with traffic signal priority through SUMO.
@@ -127,41 +122,21 @@ The prototype was evaluated using a roadside video input and a SUMO traffic simu
 
 ## 📁 Project Structure
 
+The repository contains the project notebook and the files required for the emergency vehicle priority traffic simulation.
+
+The main notebook is:
+
 ```text
-AI-Emergency-Vehicle-Priority-Traffic-System/
-│
-├── AI_Emergency_Traffic_Colab.ipynb
-├── README.md
-├── requirements.txt
-│
-├── src/
-│   ├── detection/
-│   ├── tracking/
-│   └── traffic_control/
-│
-├── data/
-│   └── sample_data/
-│
-├── sumo_scenarios/
-│   ├── network.net.xml
-│   ├── traffic_fcfs_test.rou.xml
-│   └── simulation.sumocfg
-│
-├── outputs/
-│   ├── detection/
-│   ├── lane_mapping/
-│   └── simulation/
-│
-└── tests/
+AI_Based_Emergency_Traffic_Colab.ipynb
 ```
 
-*The structure above is illustrative. Use the actual directory names and files from your project ZIP when organizing the repository.*
+The project ZIP contains the implementation files, SUMO configuration, data, and simulation outputs. Refer to the repository folders for the complete source code and supporting files.
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 
-- Python 3.10 or a compatible Python environment
+- Python 3.13 or a compatible Python environment
 - Google Colab or Jupyter Notebook
 - SUMO traffic simulator
 - Required Python dependencies
@@ -169,13 +144,14 @@ AI-Emergency-Vehicle-Priority-Traffic-System/
 
 ### Run in Google Colab
 
-1. Download or clone this repository.
-2. Open `AI_Emergency_Traffic_Colab.ipynb` in Google Colab.
-3. Upload or extract the required project files.
-4. Install the dependencies specified in the project.
-5. Configure SUMO and verify the simulation file paths.
-6. Execute the notebook cells in the specified order.
-7. Review the detection, lane mapping, and simulation outputs.
+1. Open the project repository on GitHub.
+2. Download or clone the repository.
+3. Open `AI_Based_Emergency_Traffic_Colab.ipynb` in Google Colab.
+4. Upload or extract the required project files.
+5. Install the dependencies specified in the project.
+6. Configure SUMO and verify the simulation file paths.
+7. Execute the notebook cells in the specified order.
+8. Review the detection, lane mapping, and simulation outputs.
 
 For the original execution environment, refer to the notebook and the project configuration files for the exact setup and dependency versions.
 
@@ -210,19 +186,18 @@ The detection model and lane mapping approach require further evaluation under r
 
 **Project Developed By:** Himanshu Upadhyay
 
-**Under the Guidance of:** [Mr. Aniket Sharma]
+**Under the Guidance of:** Mr. Aniket Sharma
 
-This project was developed as part of a research and educational initiative under the guidance and mentorship of [Mr. Aniket Sharma].
+This project was developed as part of a research and educational initiative under the guidance and mentorship of Mr. Aniket Sharma.
 
 The project focuses on AI-based emergency vehicle detection and traffic signal prioritization using YOLOv8, ByteTrack, and SUMO simulation.
 
-
-
 ## 📄 License
 
-This project is intended for research and educational purposes. A license should be added to the repository if you intend to allow others to reuse, modify, or distribute the source code.
+This project is intended for research and educational purposes.
+
+A license should be added to the repository if you intend to allow others to reuse, modify, or distribute the source code.
 
 ---
 
 ⭐ If you find this project interesting, consider starring the repository.
-
